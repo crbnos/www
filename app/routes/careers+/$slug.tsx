@@ -226,8 +226,9 @@ function Facts({ job }: { job: Job }) {
   const facts = [
     { label: "Location", value: job.location },
     { label: "Type", value: job.employmentType },
+    ...(job.ote ? [{ label: "OTE", value: job.ote }] : []),
     ...(job.travel ? [{ label: "Travel", value: job.travel }] : []),
-    { label: "Eligibility", value: "U.S. persons only (ITAR)" },
+    { label: "Eligibility", value: "U.S. persons only" },
   ];
   return (
     <dl className="divide-y divide-border border-y border-border">
@@ -279,7 +280,12 @@ export default function CareerRole() {
           {job.title}
         </h1>
         <p className="mt-5 font-mono text-[11px] uppercase leading-relaxed tracking-[0.15em] text-muted-foreground">
-          {[job.location, job.employmentType, job.travel]
+          {[
+            job.location,
+            job.employmentType,
+            job.ote && `${job.ote} OTE`,
+            job.travel,
+          ]
             .filter(Boolean)
             .join(" · ")}
         </p>

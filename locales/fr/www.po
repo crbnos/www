@@ -68,7 +68,7 @@ msgstr "Environnements isolés et contrôlés par l'ITAR"
 msgid "All Carbon trademarks, logos, or other brand elements can never be modified or used for any other purpose other than to represent Carbon Manufacturing Systems Corporation."
 msgstr "Toutes les marques commerciales, logos ou autres éléments de marque de Carbon ne peuvent jamais être modifiés ou utilisés à d'autres fins que de représenter Carbon Manufacturing Systems Corporation."
 
-#: app/routes/careers+/$slug.tsx:275
+#: app/routes/careers+/$slug.tsx:276
 msgid "All roles"
 msgstr "Tous les postes"
 
@@ -94,7 +94,7 @@ msgstr "Documentation API"
 msgid "API-first, realtime subscriptions, forward/finite scheduling, and 1,000 little details to make the juice of using an ERP worth the squeeze."
 msgstr "API-first, abonnements en temps réel, planification avant/finie, et 1 000 petits détails qui rendent l'utilisation d'un ERP digne de l'effort."
 
-#: app/routes/careers+/$slug.tsx:253
+#: app/routes/careers+/$slug.tsx:254
 msgid "Apply for this role"
 msgstr "Postuler à ce poste"
 
@@ -957,7 +957,7 @@ msgstr "opérateurs, tâches et centres de travail"
 msgid "Opportunity opened for the customer"
 msgstr "Opportunité ouverte pour le client"
 
-#: app/routes/careers+/$slug.tsx:321
+#: app/routes/careers+/$slug.tsx:327
 msgid "Or email <0>{CAREERS_EMAIL}</0>."
 msgstr "Ou écrivez à <0>{CAREERS_EMAIL}</0>."
 
@@ -969,7 +969,7 @@ msgstr "Ou auto-héberger le noyau open source"
 msgid "orders, inventory and actual costs"
 msgstr "commandes, inventaire et coûts réels"
 
-#: app/routes/careers+/_index.tsx:87
+#: app/routes/careers+/_index.tsx:92
 msgid "Our code is public at <0>github.com/crbnos/carbon</0>, so you can read it before you apply."
 msgstr "Notre code est public sur <0>github.com/crbnos/carbon</0>, vous pouvez donc le lire avant de postuler."
 
@@ -1401,7 +1401,7 @@ msgstr "Afficher le guide d'installation"
 msgid "View our source code and contribute"
 msgstr "Consultez notre code source et contribuez"
 
-#: app/routes/careers+/_index.tsx:78
+#: app/routes/careers+/_index.tsx:83
 msgid "View role"
 msgstr "Voir le poste"
 

@@ -25,6 +25,8 @@ export type Job = {
   location: string;
   employmentType: string;
   travel?: string;
+  /** On-target earnings (base plus commission at quota), shown as written, e.g. "$250K - $300K". */
+  ote?: string;
   /** Annual base pay in USD. Leave unset until a range is approved. */
   salary?: { min: number; max: number };
   datePosted: string;
@@ -202,20 +204,22 @@ const SOFTWARE_ENGINEER: Job = {
   ],
 };
 
-const ACCOUNT_EXECUTIVE: Job = {
+const FOUNDING_ACCOUNT_EXECUTIVE: Job = {
+  // The URL stays /careers/account-executive so links already shared keep working.
   slug: "account-executive",
-  title: "Account Executive (US)",
-  shortTitle: "Account Executive",
+  title: "Founding Account Executive (US)",
+  shortTitle: "Founding Account Executive",
   summary:
-    "Sell Carbon to manufacturers as our first account executive. Find your own deals, run your own demos and build our outbound from scratch.",
+    "Sell Carbon to manufacturers as our founding account executive. Find your own deals, run your own demos and build our outbound from scratch.",
   location: "Remote in the United States",
   employmentType: "Full-time",
-  travel: "Up to 25% travel",
+  travel: "Up to 50% travel",
+  ote: "$250K - $300K",
   datePosted: "2026-11-17",
   metaDescription:
-    "Carbon is hiring its first US-based account executive to sell Carbon, the open-source ERP, MES and QMS, to manufacturers that build hard things.",
+    "Carbon is hiring a US-based founding account executive to sell Carbon, the open-source ERP, MES and QMS, to manufacturers that build hard things.",
   intro:
-    "Carbon is hiring its first account executive. Until now, our CEO has run every sales cycle himself. New leads come in about once a day, and we've done almost no outbound. You'll find and run your own deals from the first call to the signed agreement, and you'll build our outbound from scratch.",
+    "Carbon is hiring a founding account executive. Until now, our CEO has run every sales cycle himself. New leads come in about once a day, and we've done almost no outbound. You'll find and run your own deals from the first call to the signed agreement, and you'll build our outbound from scratch.",
   about: [
     "Carbon is open-source software that runs a manufacturing business from the sales order to the shipped part. Planning, purchasing, inventory, the shop floor, quality, maintenance and accounting all run on one database.",
     "Our customers get the source code, so they can change anything and never get locked in. They run Carbon in our cloud, in their own cloud (including AWS GovCloud), or on their own servers. Our code is public at github.com/crbnos/carbon, so you can read it before you apply.",
@@ -256,7 +260,7 @@ const ACCOUNT_EXECUTIVE: Job = {
       items: [
         {
           label: "Salary and commission",
-          text: "a base salary, plus commission on every customer you sign. There's no cap on commission.",
+          text: "on-target earnings (OTE) of $250K - $300K, made up of a base salary plus commission on every customer you sign. There's no cap on commission.",
         },
         { label: "Benefits", text: "health insurance." },
       ],
@@ -271,7 +275,7 @@ const ACCOUNT_EXECUTIVE: Job = {
         "You're comfortable selling to a founder, a software engineer, and a COO or head of production at a Fortune 500 company in the same week, and you know when to bring one of our engineers into the call.",
         "You tell buyers the truth, including when Carbon isn't the right fit, and you don't run down competitors to win a deal.",
         "You take ownership, work independently and don't need much direction to get things done.",
-        "You can travel up to 25% of the time for customer visits and trade shows.",
+        "You can travel up to 50% of the time for customer visits and trade shows.",
       ],
     },
     {
@@ -307,7 +311,7 @@ const ACCOUNT_EXECUTIVE: Job = {
 const JOBS: Job[] = [
   FORWARD_DEPLOYED_ENGINEER,
   SOFTWARE_ENGINEER,
-  ACCOUNT_EXECUTIVE,
+  FOUNDING_ACCOUNT_EXECUTIVE,
 ];
 
 export function getJobs(): Job[] {

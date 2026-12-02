@@ -68,7 +68,7 @@ msgstr "Hava boşluğu ve ITAR kontrollü ortamlar"
 msgid "All Carbon trademarks, logos, or other brand elements can never be modified or used for any other purpose other than to represent Carbon Manufacturing Systems Corporation."
 msgstr "Tüm Carbon ticari markaları, logoları veya diğer marka öğeleri hiçbir zaman değiştirilemez veya Carbon Manufacturing Systems Corporation'ı temsil etmek dışında başka herhangi bir amaç için kullanılamaz."
 
-#: app/routes/careers+/$slug.tsx:275
+#: app/routes/careers+/$slug.tsx:276
 msgid "All roles"
 msgstr "Tüm pozisyonlar"
 
@@ -94,7 +94,7 @@ msgstr "API Dokümanları"
 msgid "API-first, realtime subscriptions, forward/finite scheduling, and 1,000 little details to make the juice of using an ERP worth the squeeze."
 msgstr "API-first, gerçek zamanlı abonelikler, ileri/sonlu planlama ve bir ERP kullanmanın zorluğuna değer katacak 1.000 küçük ayrıntı."
 
-#: app/routes/careers+/$slug.tsx:253
+#: app/routes/careers+/$slug.tsx:254
 msgid "Apply for this role"
 msgstr "Bu pozisyona başvur"
 
@@ -957,7 +957,7 @@ msgstr "operatörler, işler ve iş merkezleri"
 msgid "Opportunity opened for the customer"
 msgstr "Müşteri için fırsat açıldı"
 
-#: app/routes/careers+/$slug.tsx:321
+#: app/routes/careers+/$slug.tsx:327
 msgid "Or email <0>{CAREERS_EMAIL}</0>."
 msgstr "Ya da <0>{CAREERS_EMAIL}</0> adresine e-posta gönderin."
 
@@ -969,7 +969,7 @@ msgstr "Ya da açık kaynak çekirdeği kendi barındırın"
 msgid "orders, inventory and actual costs"
 msgstr "siparişler, envanter ve gerçek maliyetler"
 
-#: app/routes/careers+/_index.tsx:87
+#: app/routes/careers+/_index.tsx:92
 msgid "Our code is public at <0>github.com/crbnos/carbon</0>, so you can read it before you apply."
 msgstr "Kodumuz <0>github.com/crbnos/carbon</0> adresinde herkese açık, bu yüzden başvurmadan önce okuyabilirsiniz."
 
@@ -1401,7 +1401,7 @@ msgstr "Kurulum Kılavuzunu Görüntüle"
 msgid "View our source code and contribute"
 msgstr "Kaynak kodlarımızı görüntüleyin ve katkıda bulunun"
 
-#: app/routes/careers+/_index.tsx:78
+#: app/routes/careers+/_index.tsx:83
 msgid "View role"
 msgstr "Pozisyonu gör"
 
