@@ -66,7 +66,12 @@ export default function CareersIndex() {
                     {job.shortTitle}
                   </h3>
                   <p className="mt-2 font-mono text-[11px] uppercase leading-relaxed tracking-[0.15em] text-muted-foreground">
-                    {[job.location, job.employmentType, job.travel]
+                    {[
+                      job.location,
+                      job.employmentType,
+                      job.ote && `${job.ote} OTE`,
+                      job.travel,
+                    ]
                       .filter(Boolean)
                       .join(" · ")}
                   </p>

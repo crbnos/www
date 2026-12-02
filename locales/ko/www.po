@@ -68,7 +68,7 @@ msgstr "에어갭 및 ITAR 통제 환경"
 msgid "All Carbon trademarks, logos, or other brand elements can never be modified or used for any other purpose other than to represent Carbon Manufacturing Systems Corporation."
 msgstr "모든 Carbon 상표, 로고 또는 기타 브랜드 요소는 Carbon Manufacturing Systems Corporation을 나타내기 위한 목적 이외에는 수정되거나 사용될 수 없습니다."
 
-#: app/routes/careers+/$slug.tsx:275
+#: app/routes/careers+/$slug.tsx:276
 msgid "All roles"
 msgstr "모든 직무"
 
@@ -94,7 +94,7 @@ msgstr "API 문서"
 msgid "API-first, realtime subscriptions, forward/finite scheduling, and 1,000 little details to make the juice of using an ERP worth the squeeze."
 msgstr "API-first, 실시간 구독, 전방향/유한 일정 관리, 그리고 ERP 사용의 가치를 충분히 누릴 수 있게 하는 1,000가지 작은 세부 사항."
 
-#: app/routes/careers+/$slug.tsx:253
+#: app/routes/careers+/$slug.tsx:254
 msgid "Apply for this role"
 msgstr "이 직무에 지원하기"
 
@@ -957,7 +957,7 @@ msgstr "운영자, 작업 및 작업 센터"
 msgid "Opportunity opened for the customer"
 msgstr "고객을 위해 기회 개설됨"
 
-#: app/routes/careers+/$slug.tsx:321
+#: app/routes/careers+/$slug.tsx:327
 msgid "Or email <0>{CAREERS_EMAIL}</0>."
 msgstr "또는 <0>{CAREERS_EMAIL}</0>로 이메일을 보내주세요."
 
@@ -969,7 +969,7 @@ msgstr "또는 오픈 소스 코어를 자체 호스팅"
 msgid "orders, inventory and actual costs"
 msgstr "주문, 인벤토리 및 실제 비용"
 
-#: app/routes/careers+/_index.tsx:87
+#: app/routes/careers+/_index.tsx:92
 msgid "Our code is public at <0>github.com/crbnos/carbon</0>, so you can read it before you apply."
 msgstr "우리 코드는 <0>github.com/crbnos/carbon</0>에 공개되어 있으니 지원하기 전에 읽어보실 수 있습니다."
 
@@ -1401,7 +1401,7 @@ msgstr "설치 가이드 보기"
 msgid "View our source code and contribute"
 msgstr "우리의 소스 코드를 보고 기여하세요"
 
-#: app/routes/careers+/_index.tsx:78
+#: app/routes/careers+/_index.tsx:83
 msgid "View role"
 msgstr "직무 보기"
 

@@ -68,7 +68,7 @@ msgstr "隔离式和ITAR控制的环境"
 msgid "All Carbon trademarks, logos, or other brand elements can never be modified or used for any other purpose other than to represent Carbon Manufacturing Systems Corporation."
 msgstr "所有Carbon商标、徽标或其他品牌元素不得以任何方式修改或用于任何其他目的，仅限用于代表Carbon Manufacturing Systems Corporation。"
 
-#: app/routes/careers+/$slug.tsx:275
+#: app/routes/careers+/$slug.tsx:276
 msgid "All roles"
 msgstr "所有职位"
 
@@ -94,7 +94,7 @@ msgstr "API 文档"
 msgid "API-first, realtime subscriptions, forward/finite scheduling, and 1,000 little details to make the juice of using an ERP worth the squeeze."
 msgstr "API优先、实时订阅、正向/有限调度，以及1,000多个小细节，让使用ERP物有所值。"
 
-#: app/routes/careers+/$slug.tsx:253
+#: app/routes/careers+/$slug.tsx:254
 msgid "Apply for this role"
 msgstr "申请此职位"
 
@@ -957,7 +957,7 @@ msgstr "操作员、工作和工作中心"
 msgid "Opportunity opened for the customer"
 msgstr "为客户打开的商机"
 
-#: app/routes/careers+/$slug.tsx:321
+#: app/routes/careers+/$slug.tsx:327
 msgid "Or email <0>{CAREERS_EMAIL}</0>."
 msgstr "或发送邮件至 <0>{CAREERS_EMAIL}</0>。"
 
@@ -969,7 +969,7 @@ msgstr "或自托管开源核心"
 msgid "orders, inventory and actual costs"
 msgstr "订单、库存和实际成本"
 
-#: app/routes/careers+/_index.tsx:87
+#: app/routes/careers+/_index.tsx:92
 msgid "Our code is public at <0>github.com/crbnos/carbon</0>, so you can read it before you apply."
 msgstr "我们的代码公开在 <0>github.com/crbnos/carbon</0>，你可以在申请前先阅读。"
 
@@ -1401,7 +1401,7 @@ msgstr "查看安装指南"
 msgid "View our source code and contribute"
 msgstr "查看我们的源代码并做出贡献"
 
-#: app/routes/careers+/_index.tsx:78
+#: app/routes/careers+/_index.tsx:83
 msgid "View role"
 msgstr "查看职位"
 
